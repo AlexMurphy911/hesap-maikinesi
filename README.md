@@ -1,30 +1,34 @@
 # Hesap Makinesi
 
-created by alex · Sürüm 1.2.1
+created by alex Â· SÃ¼rÃ¼m 1.2.5
 
-Türkçe arayüzlü, işlem geçmişi ve açık/koyu tema seçenekleri bulunan masaüstü hesap makinesi.
+TÃ¼rkÃ§e arayÃ¼zlÃ¼, 18 hesaplama ve dÃ¶nÃ¼ÅŸtÃ¼rme modu, iÅŸlem geÃ§miÅŸi ve aÃ§Ä±k/koyu tema seÃ§enekleri bulunan masaÃ¼stÃ¼ hesap makinesi. Bu sÃ¼rÃ¼mde tÃ¼m modlarda, menÃ¼lerde ve giriÅŸ alanlarÄ±nda yazÄ± kenarÄ± yumuÅŸatma uygulanÄ±r.
 
-## İndir
+## Ä°ndir
 
-- **[Kurulum sihirbazını indir](Hesap-Makinesi-Kurulum.exe?raw=true)**
-- [Taşınabilir uygulamayı indir](HesapMakinesi.exe?raw=true)
+- **[Hesap Makinesi kurulum sihirbazÄ± (EXE)](https://github.com/AlexMurphy911/hesap-maikinesi/releases/download/v1.2.5/Hesap-Makinesi-Kurulum.exe)**
+- [Hesap Makinesi taÅŸÄ±nabilir uygulama (EXE)](https://github.com/AlexMurphy911/hesap-maikinesi/releases/download/v1.2.5/HesapMakinesi.exe)
+- [Slack 4.53.292 â€” Windows x64 EXE kurulumu](https://github.com/AlexMurphy911/hesap-maikinesi/releases/download/v1.2.5/SlackSetup.exe)
+- [TÃ¼m sÃ¼rÃ¼m dosyalarÄ±](https://github.com/AlexMurphy911/hesap-maikinesi/releases/tag/v1.2.5)
 
-## Kurulum
+Bu indirmeler MSIX veya Microsoft Store kurulumu gerektirmez.
 
-`Hesap-Makinesi-Kurulum.exe` dosyasını çalıştırıp sihirbazı takip edin. Uygulama mevcut kullanıcı hesabına kurulur; yönetici izni istemez.
+## Hesap Makinesi kurulumu
 
-Masaüstü ve Başlat menüsü kısayolları varsayılan olarak seçilidir. İsterseniz kurulum sırasında **Windows ile başlat** seçeneğini de açabilirsiniz.
+`Hesap-Makinesi-Kurulum.exe` dosyasÄ±nÄ± Ã§alÄ±ÅŸtÄ±rÄ±p sihirbazÄ± takip edin. Uygulama mevcut kullanÄ±cÄ± hesabÄ±na kurulur; yÃ¶netici izni istemez. MasaÃ¼stÃ¼ ve BaÅŸlat menÃ¼sÃ¼ kÄ±sayollarÄ± seÃ§ilebilir. Kurulumda **Windows ile baÅŸlat** seÃ§eneÄŸi de bulunur.
 
-Kaldırmak için Windows'un yüklü uygulamalar listesindeki **Hesap Makinesi** kaydını kullanın. Kaldırma işlemi kişisel ayarları ve işlem geçmişini korur.
+`HesapMakinesi.exe` tek baÅŸÄ±na taÅŸÄ±nabilir olarak Ã§alÄ±ÅŸÄ±r. BaÅŸka bir Windows bilgisayarÄ±na kopyalayabilirsiniz.
 
-## Taşınabilir kullanım
+**Gereksinim:** .NET Framework 4.7.2 veya Ã¼zeri bulunan Windows masaÃ¼stÃ¼. Kurulum sihirbazÄ± gerekli .NET sÃ¼rÃ¼mÃ¼nÃ¼ kontrol eder. BilgisayarÄ±n uygulama Ã§alÄ±ÅŸtÄ±rma ilkeleri geÃ§erlidir.
 
-`HesapMakinesi.exe` tek başına çalışır. Başka bir Windows bilgisayarına kopyalayabilirsiniz.
+KaldÄ±rma iÅŸlemi kiÅŸisel ayarlarÄ± ve iÅŸlem geÃ§miÅŸini korur.
 
-**Gereksinim:** Windows masaüstü ve .NET Framework 4.7.2 veya üzeri. Kurulum sihirbazı gerekli .NET sürümünü kontrol eder. Kurumsal bilgisayarlardaki uygulama çalıştırma ilkeleri geçerlidir.
+## Slack kurulumu
 
-## Doğrulama
+`SlackSetup.exe`, Slack Technologies tarafÄ±ndan dijital olarak imzalanmÄ±ÅŸ resmi Windows x64 kurulumudur. Slack Ã¼Ã§Ã¼ncÃ¼ taraf bir uygulamadÄ±r; hesap makinesinden ayrÄ± kurulur. MSIX kullanamayan bilgisayarlar iÃ§in EXE paketi eklenmiÅŸtir.
 
-Bu sürüm uygulama kontrollerinden ve 48 kurulum, güncelleme ve kaldırma kontrolünden geçti. İndirilen dosyaların SHA-256 değerleri [SHA256SUMS.txt](SHA256SUMS.txt) dosyasındadır.
+Resmi kaynak: [Slack Windows indirme sayfasÄ±](https://slack.com/downloads/windows).
 
-Bu depo yalnızca hesap makinesinin kurulum dosyasını ve taşınabilir sürümünü içerir.
+## DoÄŸrulama
+
+Hesap Makinesi 263 uygulama kontrolÃ¼nden ve 48 kurulum, gÃ¼ncelleme ve kaldÄ±rma kontrolÃ¼nden geÃ§ti. Slack kurulumunun resmi dijital imzasÄ± doÄŸrulandÄ±. Ä°ndirilen dosyalarÄ±n SHA-256 deÄŸerleri [SHA256SUMS.txt](SHA256SUMS.txt) dosyasÄ±ndadÄ±r.
